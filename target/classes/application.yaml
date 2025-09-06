@@ -1,0 +1,19 @@
+#The following specifies the username, password, connection location and port number
+spring:
+   datasource:
+      username: dealer-inventory
+      password: dealer-inventory
+      url: jdbc:mysql://localhost:3306/dealer-inventory
+      
+#ddl-auto is set to none so that it relies on the data.sql and schema.sql files.
+#This will make the database more controllable
+#Show-sql is set to true to make debugging simpler as queries executed will be in the console      
+   jpa:
+      hibernate:
+        ddl-auto: none
+      show-sql: true
+   
+ #Mode is set to always to ensure data.sql and schema.sql run every time the application is run.
+   sql: 
+     init:
+       mode: always
